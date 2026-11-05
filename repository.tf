@@ -4,31 +4,31 @@ locals {
       name    = "Ubuntu 24.04.4"
       vendor  = "Ubuntu"
       version = "Ubuntu Server 24.04.4 LTS"
-      link    = "http://10.135.5.2/os/ubuntu-24.04.4-live-server-amd64.iso"
+      link    = "https://10.135.5.2/os/ubuntu-24.04.4-live-server-amd64.iso"
     },
     {
       name    = "Red Hat 9.6"
       vendor  = "Red Hat"
       version = "Red Hat Enterprise Linux 9.6"
-      link    = "http://10.135.5.2/os/RHEL-9.6.0-20250408.20-x86_64-dvd1.iso"
+      link    = "https://10.135.5.2/os/RHEL-9.6.0-20250408.20-x86_64-dvd1.iso"
     },
     {
-      name    = "Windows 2025 July 2025 update"
+      name    = "Red Hat 10.0"
+      vendor  = "Red Hat"
+      version = "Red Hat Enterprise Linux 10.0"
+      link    = "https://10.135.5.2/os/rhel-10.0-x86_64-dvd.iso"
+    },
+    {
+      name    = "Windows 2025 Sep 2026 update"
       vendor  = "Microsoft"
       version = "Windows Server 2025"
-      link    = "http://10.135.5.2/os/en-us_windows_server_2025_updated_july_2025_x64_dvd_a1f0681d.iso"
-    },
-    {
-      name    = "Windows 2022 July 2022 update"
-      vendor  = "Microsoft"
-      version = "Windows Server 2022"
-      link    = "http://10.135.5.2/os/en-us_windows_server_2022_updated_july_2025_x64_dvd_f3e39b78.iso"
+      link    = "https://10.135.5.2/os/en-us_windows_server_2025_updated_sep_2026_x64_dvd_f69d8ae5.iso"
     },
     {
       name    = "ESXi 9"
       vendor  = "VMware"
       version = "ESXi 9.0"
-      link    = "http://10.135.5.2/os/ESXi-9.0.0-24649004-standard-Custom-20250522-1122.iso"
+      link    = "https://10.135.5.2/os/ESXi-9.0.0-24649004-standard-Custom-20250522-1122.iso"
     },
   ]
 }
@@ -88,10 +88,10 @@ resource "intersight_firmware_server_configuration_utility_distributable" "scu" 
     ignore_changes = [tags]
   }
 
-  name        = "SCU 7.1.7.260200"
+  name        = "SCU 7.1.8.260100"
   description = local.description
   vendor      = "Cisco"
-  nr_version  = "SCU 7.1.7.260200"
+  nr_version  = "7.1(8.260100)"
   // Scope the SCU import to the Unified Edge compute model this repo targets.
   supported_models = ["UCSXE-130C-M8"]
 
@@ -103,7 +103,7 @@ resource "intersight_firmware_server_configuration_utility_distributable" "scu" 
   nr_source {
     additional_properties = jsonencode({
       IsPasswordSet = false
-      LocationLink  = "http://10.135.5.2/scu/ucsxe-scu-7.1.7.260200.iso"
+      LocationLink  = "https://10.135.5.2/scu/ucsxe-scu-7.1.8.260100.iso"
       Username      = ""
     })
     object_type = "softwarerepository.HttpServer"
