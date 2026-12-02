@@ -25,10 +25,10 @@ locals {
       link    = "https://10.135.5.2/os/en-us_windows_server_2025_updated_sep_2026_x64_dvd_f69d8ae5.iso"
     },
     {
-      name    = "ESXi 9"
+      name    = "ESXi 9.1"
       vendor  = "VMware"
-      version = "ESXi 9.0"
-      link    = "https://10.135.5.2/os/ESXi-9.0.0-24649004-standard-Custom-20250522-1122.iso"
+      version = "ESXi 9.1"
+      link    = "https://10.135.5.2/os/VMware-ESXi-9.1.1.0.25714478-Custom-Cisco-9.1.1.0-a.iso"
     },
   ]
 }
