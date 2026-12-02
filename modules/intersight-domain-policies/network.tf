@@ -117,6 +117,34 @@ resource "intersight_fabric_switch_control_policy" "ue_switch_jumbo_frames" {
   }
 }
 
+resource "intersight_fabric_switch_control_policy" "ue_stp" {
+  name               = "ue-stp-jumbo-no-lldp"
+  description        = "STP and jumbo on, LLDP off"
+  target_platform    = "Unified Edge"
+  enable_jumbo_frame = true
+
+  lldp_settings {
+    enabled = false
+  }
+
+  stp_settings {
+    stp_mode = "RPVST+"
+  }
+
+  organization {
+    object_type = "organization.Organization"
+    moid        = var.org_moid
+  }
+
+  dynamic "tags" {
+    for_each = var.tags
+    content {
+      key   = tags.key
+      value = tags.value
+    }
+  }
+}
+
 resource "intersight_fabric_system_qos_policy" "default_qos" {
   name            = "ue-default-qos"
   description     = "Unified Edge chassis default QoS policy"
