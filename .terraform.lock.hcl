@@ -2,15 +2,15 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.terraform.io/ciscodevnet/intersight" {
-  version     = "1.0.79"
-  constraints = "1.0.79"
+  version     = "1.0.80"
+  constraints = "1.0.80"
   hashes = [
-    "h1:iG4X+y1G63uWPWmwLhFkShtr4sTBABMUKGeX5/Ur7Qk=",
-    "zh:38bdb327ffb30fa92a1422f5e5921d0a8f10a2dd27f503f87e640939e781e43c",
-    "zh:40ad7c79cf769cbf886f45578ec7bb66fa703fce1e2199907bae23905db2ffc4",
-    "zh:543e9cd901e827958d0b5f103c297b730704c0258a57546b9cd823613e544e38",
-    "zh:a3f00207101437143d65e8b0869d2c54bbc828076a3e6bbddb768fb52864ff29",
-    "zh:be3d19a0af0b0ddc9f121c295828822a8a88a7984e90a02db7c5f3451cef61a7",
+    "h1:mRJU59W/Jy6Noxslq11vvOjHIvGdh+m8hOubNuXp4ds=",
+    "zh:15bcd10f46fb7eb84b3847f56a2d6b247eeaa5e0ac2a94a73af6b0efafecc54d",
+    "zh:51d12f7f9c539cd6a8628611f9230b43d407ee306c7bbbd8c5c8acb944de3bcf",
+    "zh:88fb90d661f6a955092e870ba34411a7584380df0609edc90d4296c061b6340c",
+    "zh:ac0ce04d859b23bfa8039551e1db36b70204b78ec3de3a51c04cd8be4751178c",
+    "zh:c46b59db39dd31370e6a8af4ebe650f372f9cf808a38a03d7648fbd9ae9a7e97",
     "zh:f569b65999264a9416862bca5cd2a6177d94ccb0424f3a4ef424428912b9cb3c",
   ]
 }
